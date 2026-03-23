@@ -1,0 +1,81 @@
+/* --- CSS ASLI KAMU (DIPERTAHANKAN) --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px; 
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 { color: #2c3e50; text-align: center; margin-bottom: 20px;}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px; 
+}
+
+th, td {
+    border-bottom: 1px solid #eee;
+    padding: 12px 8px; 
+    text-align: left;
+    vertical-align: top; 
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+}
+
+tr:hover { background-color: #f1f7fc; }
+
+.btn-link {
+    display: inline-block;
+    padding: 5px 10px;
+    background-color: #e67e22;
+    color: white !important;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 12px;
+}
+.btn-link:hover { background-color: #d35400; }
+
+/* --- TAMBAHAN UNTUK NAVIGASI TAB --- */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+}
+
+.navbar button {
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    background: #34495e;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar button:hover {
+    background: #2c3e50;
+    transform: translateY(-2px);
+}
+
+.tab-content h3 {
+    color: #2c3e50;
+    border-left: 5px solid #3498db;
+    padding-left: 10px;
+}

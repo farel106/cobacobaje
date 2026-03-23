@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Physics Study Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Study Dashboard</h1>
+        <div id="status-kuliah" style="background: #fff3cd; padding: 15px; border-radius: 10px; margin-bottom: 20px; border-left: 5px solid #ffc107; display: none; color: #856404; position: relative;">
+            <span id="pesan-pengingat"></span>
+            <button onclick="tutupPengingat()" style="position: absolute; right: 10px; top: 10px; background: none; border: none; font-size: 18px; cursor: pointer; color: #856404; font-weight: bold;">&times;</button>
+        </div>
+            <span id="pesan-pengingat"></span>
+        </div>
+        <nav class="navbar">
+            <button onclick="bukaTab('tab-jadwal')">🗓️ Jadwal</button>
+            <button onclick="bukaTab('tab-tugas')">📝 Tugas</button>
+            <button onclick="tabIPK()">📈 Progres</button>
+        </nav>
+
+        <div id="tab-jadwal" class="tab-content">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nama MK & Dosen</th>
+                        <th>SKS</th>
+                        <th>Lokasi</th>
+                        <th>Hari & Waktu</th>
+                        <th>Sumber Belajar</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelBody">
+                    </tbody>
+            </table>
+        </div>
+
+        <div id="tab-tugas" class="tab-content" style="display:none">
+            <h3>📝 Daftar Tugas & Deadline</h3>
+            <ul id="listTugas">
+                <li> none</li>
+                <li>none</li>
+            </ul>
+        </div>
+
+        <div id="tab-ipk" class="tab-content" style="display:none">
+            <h3>📈 Grafik Indeks Prestasi</h3>
+            <div style="width: 100%; max-width: 600px; margin: auto;">
+                <canvas id="grafikIPK"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
