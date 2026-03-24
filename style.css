@@ -1,81 +1,169 @@
-/* --- CSS ASLI KAMU (DIPERTAHANKAN) --- */
+:root {
+    --primary: #3498db;
+    --dark: #2c3e50;
+    --bg: #f0f4f8;
+    --white: #ffffff;
+}
+
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: #f0f4f8;
+    font-family: 'Segoe UI', Roboto, Helvetica, sans-serif;
+    background-color: var(--bg);
+    margin: 0;
     padding: 20px;
 }
 
 .container {
-    max-width: 1200px; 
+    max-width: 900px;
     margin: auto;
-    background: white;
+    background: var(--white);
     padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+h1 { color: var(--dark); text-align: center; }
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.navbar button {
+    padding: 10px 18px;
+    border: none;
+    background: #e1e8ed;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
-h1 { color: #2c3e50; text-align: center; margin-bottom: 20px;}
+.navbar button:hover { background: var(--primary); color: white; }
 
-table {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 14px; 
+/* Shortcut Buttons */
+.shortcut-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
 }
 
-th, td {
-    border-bottom: 1px solid #eee;
-    padding: 12px 8px; 
-    text-align: left;
-    vertical-align: top; 
+.btn-shortcut {
+    text-decoration: none;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    color: var(--dark);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
 }
 
-th {
-    background-color: #3498db;
+/* Input Tugas Section */
+.input-tugas-container {
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border: 1px solid #eef2f5;
+}
+
+.input-group { display: flex; flex-direction: column; gap: 5px; flex: 1; }
+.input-group label { font-size: 12px; font-weight: bold; color: #7f8c8d; }
+.input-group input { padding: 12px; border-radius: 10px; border: 1px solid #ddd; }
+
+.datetime-row { display: flex; gap: 10px; }
+
+.btn-tambah {
+    background: linear-gradient(135deg, #3498db, #2980b9);
     color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
 }
 
-tr:hover { background-color: #f1f7fc; }
+/* List Tugas */
+.todo-list { list-style: none; padding: 0; margin-top: 20px; }
+.todo-item {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 6px solid var(--primary);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+}
 
+/* Table */
+.table-responsive { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th { background: var(--primary); color: white; padding: 12px; text-align: left; }
+td { padding: 12px; border-bottom: 1px solid #eee; font-size: 14px; }
+
+/* Alert Box */
+.alert-box {
+    background: #fff3cd;
+    color: #856404;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    position: relative;
+    border-left: 5px solid #ffc107;
+}
+
+.close-btn { position: absolute; right: 10px; top: 10px; background: none; border: none; cursor: pointer; font-size: 18px; }
 .btn-link {
     display: inline-block;
     padding: 5px 10px;
-    background-color: #e67e22;
+    background-color: #e67e22; /* Warna Orange favoritmu */
     color: white !important;
     text-decoration: none;
     border-radius: 4px;
     font-weight: bold;
     font-size: 12px;
-}
-.btn-link:hover { background-color: #d35400; }
-
-/* --- TAMBAHAN UNTUK NAVIGASI TAB --- */
-.navbar {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-    margin-bottom: 30px;
-    border-bottom: 2px solid #eee;
-    padding-bottom: 15px;
-}
-
-.navbar button {
-    padding: 10px 20px;
-    cursor: pointer;
-    border: none;
-    background: #34495e;
-    color: white;
-    border-radius: 8px;
-    font-weight: bold;
     transition: 0.3s;
 }
 
-.navbar button:hover {
-    background: #2c3e50;
-    transform: translateY(-2px);
+/* Efek buat tombol SIAKAD & SSO (Shortcut) */
+.btn-shortcut {
+    transition: all 0.2s ease; /* Biar ganti warnanya halus */
 }
 
-.tab-content h3 {
-    color: #2c3e50;
-    border-left: 5px solid #3498db;
-    padding-left: 10px;
+.btn-shortcut:hover {
+    background-color: #3498db !important; /* Berubah Biru */
+    color: white !important;              /* Tulisan jadi putih */
+    border-color: #2980b9 !important;
+    transform: none !important;           /* Gak gerak sama sekali */
+    cursor: pointer;
+}
+/* Pastikan kolom judul tabel juga lengkap */
+th {
+    background-color: #3498db;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+/* Gaya tombol saat dipilih (Active) */
+.navbar button.active {
+    background: #3498db;
+    color: white;
+    transform: translateY(-5px); /* Efek ngambang ke atas */
+    box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+}
+
+/* Transisi halus biar gak kaku */
+.navbar button {
+    transition: all 0.3s ease;
 }
